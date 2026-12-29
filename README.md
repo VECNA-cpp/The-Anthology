@@ -112,4 +112,14 @@ Not a squeezed desktop page, but its own version, made for the finger.
 
 Made with [three.js](https://threejs.org/), [Blender](https://www.blender.org/), [GSAP](https://gsap.com/), [Lenis](https://github.com/darkroomengineering/lenis) and [Vite](https://vite.dev/).
 
-<sub>The Snow world is modelled on [igloo.inc](https://www.igloo.inc/). Its original models belong to their owners and are not part of this repository.</sub>
+<br />
+
+## Credits
+
+**Jungle: my own world.** It was made for this portfolio in Blender and is not taken from any other site. The great tree, the giant trunks, the root titles, the egret and the butterflies were all built from scratch. Only some of the plants, rocks and surface textures are free public domain (CC0) assets from [Poly Haven](https://polyhaven.com/).
+
+**Snow: inspired by [igloo.inc](https://www.igloo.inc/).** I took ideas and some of the models from their site and built my own version with them. Full credit for the original work goes to igloo.inc.
+
+**Ocean: inspired by [The Sea We Breathe](https://www.bluemarinefoundation.com/the-sea-we-breathe/) by Blue Marine Foundation.** Many of the models and assets in the reef come from their site. The falling drop and the shells that hold my projects are my own additions. Full credit for the original work goes to Blue Marine Foundation and the people who made it.
+
+All rights to the original works stay with their owners, and none of their models are uploaded in this repository. If you are one of the owners and have any concern, please reach out to me by [opening an issue](https://github.com/VECNA-cpp/The-Anthology/issues).
