@@ -4,6 +4,7 @@ import { Voyage } from './voyage/Voyage.js';
 import { DropStory } from './voyage/DropStory.js';
 import { addVineHalo } from './vineGlow.js';
 import { DewThread } from './DewThread.js';
+import { loaderLines } from './loaderLines.js';
 
 // Wakes a biome or sends it to sleep. A sleeping biome also stops its CSS animations: the browser would
 // otherwise keep working on them although nobody can see them.
@@ -29,6 +30,7 @@ window.addEventListener('DOMContentLoaded', () => {
   window.scrollTo(0, 0);
   const loaderBar = document.getElementById('master-loader-bar');
   const loaderStatus = document.getElementById('master-loader-status');
+  const lines = loaderLines(loaderStatus);
   const enterBtn = document.getElementById('master-enter-btn');
   const preloader = document.getElementById('master-preloader');
   const biomeLoadStatus = {
@@ -70,17 +72,6 @@ window.addEventListener('DOMContentLoaded', () => {
     if (loaderBar) {
       loaderBar.style.width = `${totalProgress}%`;
     }
-    if (loaderStatus) {
-      if (totalProgress < 30) {
-        loaderStatus.innerText = '“Awakening the digital landscape...”';
-      } else if (totalProgress < 70) {
-        loaderStatus.innerText = '“Forging geometry from pure mathematics...”';
-      } else if (totalProgress < 99) {
-        loaderStatus.innerText = '“Breathing life into the ecosystem...”';
-      } else {
-        loaderStatus.innerText = '“Harnessing light and shadow...”';
-      }
-    }
     if (
       biomeLoadStatus.jungle.loaded &&
       biomeLoadStatus.snow.loaded &&
@@ -88,9 +79,7 @@ window.addEventListener('DOMContentLoaded', () => {
       !biomeLoadStatus._warmupStarted
     ) {
       biomeLoadStatus._warmupStarted = true;
-      if (loaderStatus) {
-        loaderStatus.innerText = '“Harnessing light and shadow...”';
-      }
+      lines.stay();
       // The browser prepares every effect when it first has to show it, which takes a moment. So all three worlds, the ocean's
       // title and the journey's picture are really shown now, behind a loading screen that is not quite opaque (nobody can tell).
       const curtain = document.getElementById('master-preloader');
@@ -131,6 +120,8 @@ window.addEventListener('DOMContentLoaded', () => {
         if (oceanTitle()) {
           oceanTitle().classList.remove('hero-animated');
         }
+        return lines.read();
+      }).then(() => {
         if (loaderBar) {
           loaderBar.parentElement.style.opacity = '0';
         }

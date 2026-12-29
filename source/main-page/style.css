@@ -117,27 +117,30 @@ body {
   transform: translateY(-50%);
   box-shadow: 0 0 20px 3px #ffffffe6;
 }
-@keyframes pulse-text {
-  0% {
-    opacity: 0.3;
-  }
-  50% {
-    opacity: 0.8;
-  }
-  to {
-    opacity: 0.3;
+@keyframes line-comes {
+  from {
+    opacity: 0;
   }
 }
 .loader-status {
   letter-spacing: 0.15em;
   color: #fff;
-  margin-top: 0.5rem;
+  display: grid;
+  align-items: end;
+  justify-items: center;
+  max-width: 88vw;
+  min-height: 1.5em;
+  margin: 0.5rem 0 -0.9rem;
   font-family: Inter, serif;
   font-size: 0.9rem;
   font-style: italic;
   font-weight: 300;
   transition: opacity 0.5s;
-  animation: 3s ease-in-out infinite pulse-text;
+}
+.loader-status span {
+  grid-area: 1 / 1;
+  opacity: 0.8;
+  animation: line-comes 0.6s;
 }
 .enter-btn {
   color: #ffffffb3;
