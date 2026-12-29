@@ -7,7 +7,7 @@ It starts in a jungle, freezes into snow, and ends in the ocean.
 
 <br />
 
-<a href="https://the-anthology.pages.dev/"><img src="pictures/journey.webp" alt="The whole journey: the jungle freezes over, a drop falls from the ice into the sea, and the projects wait in the reef" width="100%" /></a>
+<a href="https://the-anthology.pages.dev/"><img src="pictures/journey.avif" alt="The whole journey: the jungle freezes over, a drop falls from the ice into the sea, and the projects wait in the reef" width="100%" /></a>
 
 <br /><br />
 
