@@ -1,0 +1,92 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: Inter, sans-serif;
+  color: #fff;
+  background: #0b0906;
+  -webkit-font-smoothing: antialiased;
+}
+#webgl-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+/* The story in plain words, for those who cannot see the forest. */
+.jungle-told {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.jungle-whisper {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 6;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.9s ease;
+  will-change: transform;
+}
+.jungle-whisper.is-on { opacity: 1; }
+.jungle-whisper { font: italic 300 19px/1 'Cormorant Garamond', serif; letter-spacing: 0.04em; color: #ffe6b8; text-shadow: 0 1px 10px rgba(20, 12, 2, 0.75); padding: 14px 0 0 20px; white-space: nowrap; }
+
+/* Seven places on one root */
+.jungle-marks {
+  position: fixed;
+  z-index: 20;
+  opacity: 0;
+  transition: opacity 2s ease;
+  left: 34px;
+  top: 50%;
+  display: flex;
+  flex-direction: column;
+  transform: translateY(-50%);
+  pointer-events: auto;
+}
+.jungle-marks.is-on { opacity: 1; }
+.jungle-marks::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 14px;
+  bottom: 14px;
+  width: 1px;
+  background: linear-gradient(rgba(236, 226, 196, 0.05), rgba(236, 226, 196, 0.42), rgba(236, 226, 196, 0.05));
+}
+.jungle-marks button {
+  position: relative;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.jungle-marks button::after {
+  content: '';
+  position: absolute;
+  inset: 12px;
+  border-radius: 50%;
+  background: #cfcbb4;
+  box-shadow: 0 0 0 3px rgba(16, 20, 10, 0.55);
+  transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1), background 0.8s, box-shadow 0.8s;
+}
+.jungle-marks button:hover::after,
+.jungle-marks button[aria-current='true']::after { transform: scale(1.55); }
+.jungle-marks button:focus-visible { outline: 1px solid #ffe6b8; outline-offset: -4px; border-radius: 50%; }
+.jungle-marks button.is-awake::after {
+  background: #ffb648;
+  box-shadow: 0 0 0 3px rgba(60, 28, 4, 0.55), 0 0 16px 4px rgba(255, 160, 50, 0.65);
+}
