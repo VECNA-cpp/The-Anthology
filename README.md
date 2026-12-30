@@ -1,6 +1,6 @@
 <div align="center">
 
-# THE ANTHOLOGY
+<a href="https://the-anthology.pages.dev/"><img src="pictures/logo.webp" alt="THE ANTHOLOGY. A, N and T are grown from roots, H and L are ice, O, G and Y are water, and the big O in the middle is a ring where jungle, snow and ocean meet around one falling drop" width="100%" /></a>
 
 **A portfolio you travel through.**<br />
 It starts in a jungle, freezes into snow, and ends in the ocean.
